@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/Montserrat-SemiBold.woff2" as="font" type="font/woff2">
+		<link rel="preload" href="./assets/fonts/Montserrat-Regular.woff2" as="font" type="font/woff2">
+		<link rel="preload" href="./assets/fonts/Montserrat-Medium.woff2" as="font" type="font/woff2">
+		<link rel="preload" href="./assets/fonts/Montserrat-Bold.woff2" as="font" type="font/woff2">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Home Page</title>
+		<script defer src="./js/index.min.js?v=1755617871413"></script>
+		<link rel="stylesheet" href="./css/index.min.css?v=1755617871413">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header class="header">
+				<div class="header__container">
+					<div class="header__body">
+						<div class="header__logo">
+							<img src="./assets/img/logo.svg" alt="logo" loading="lazy">
+						</div>
+						<nav class="header__menu menu">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<button type="button" data-fls-scrollto="#about" class="menu__link">Про подушку</button>
+								</li>
+								<li class="menu__item">
+									<button type="button" data-fls-scrollto="#delivery" class="menu__link">Доставка і оплата</button>
+								</li>
+								<li class="menu__item">
+									<button type="button" data-fls-scrollto="#reviews" class="menu__link">Відгуки</button>
+								</li>
+								<li class="menu__item">
+									<button type="button" data-fls-scrollto="#contacts" class="menu__btn">Як замовити</button>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<div class="header__mobile">розпродаж -40%</div>
+				</div>
+			</header>
+			<main class="page">
+				<section class="hero">
+					<div class="hero__container">
+						<div class="hero__body">
+							<div class="hero__info">
+								<h1 class="hero__title">Ортопедична подушка</h1>
+								<div class="hero__subtitle">з ефектом пам’яті</div>
+								<p class="hero__text">Гарантований комфортний сон та легке пробудження щодня!</p>
+							</div>
+							<div class="hero__image">
+								<picture>
+									<source srcset="./assets/img/hero/hero-img-mob.webp" media="(max-width: 991.98px)">
+									<img alt="promo-img" src="./assets/img/hero/hero-img.webp">
+								</picture>
+							</div>
+							<div class="hero__img">
+								<img alt="Image" loading="lazy" src="./assets/img/hero/hero-img-2.webp">
+							</div>
+							<div class="hero__bottom">
+								<div class="hero__prices prices">
+									<div class="prices__price">
+										<span>399</span>
+										грн
+									</div>
+									<div class="prices__oldprice">
+										<span>665</span>
+										грн
+									</div>
+								</div>
+								<div class="hero__descr">*Кількість акційних товарів обмежена</div>
+								<div class="hero__btns">
+									<button type="button" data-fls-scrollto="#contacts" class="hero__btn btn">Замовити зі знижкою</button>
+									<button type="button" data-fls-scrollto="#about" class="hero__btn btn btn-empty">дізнатися більше</button>
+								</div>
+							</div>
+							<ul class="hero__features">
+								<li class="hero__feature">Гіпоалергенна</li>
+								<li class="hero__feature">Знімає напругу м’язів</li>
+								<li class="hero__feature">Зменшує набряки</li>
+								<li class="hero__feature">Покращує кровообіг</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+				<section class="info">
+					<div class="info__container">
+						<h2 class="info__title title">Вам це знайомо зі звичайною подушкою?</h2>
+						<div class="info__body">
+							<div class="info__img">
+								<img alt="Image" loading="lazy" src="./assets/img/info/info-img.webp">
+							</div>
+							<div class="info__content">
+								<ul class="info__list">
+									<li class="info__item">Прокидаєтесь з болем у шиї або голові</li>
+									<li class="info__item">Постійне відчуття втоми навіть після 8 годин сну</li>
+									<li class="info__item">Відчуваєте зранку дискомфорт у спині</li>
+									<li class="info__item">Маєте алергію на пір’я</li>
+									<li class="info__item">Важко знаходите зручне положення під час сну?</li>
+								</ul>
+								<div class="info__subtitle">ортопедична подушка з ефектом пам’яті вирішує ці проблеми</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="about" id="about">
+					<div class="about__container">
+						<div class="about__head">
+							<h2 class="about__title title">анатомічна підтримка — це більше, ніж зручність</h2>
+							<div class="about__subtitle">відчутна різниця з першої ночі</div>
+							<p class="about__text">
+								Подушка Memory latex pillow створена з піни з ефектом памʼяті, яка точно повторює
+					контури вашої шиї та голови, забезпечуючи індивідуальну підтримку.
+							</p>
+						</div>
+						<div class="about__body">
+							<div class="about__item">
+								<div class="about__content">
+									<ul class="about__list">
+										<li class="about__li">Правильне положення хребта всю ніч</li>
+										<li class="about__li">Зняття м’язової напруги</li>
+										<li class="about__li">Здоровий сон і більше глибокого сну</li>
+										<li class="about__li">Легке пробудження без болю</li>
+										<li class="about__li">Полегшення дихання під час сну</li>
+										<li class="about__li">Профілактика утворення зморшок</li>
+									</ul>
+								</div>
+								<div class="about__img">
+									<img alt="Image" loading="lazy" src="./assets/img/about/about-img.webp">
+								</div>
+							</div>
+							<div class="about__item about__item--reverse">
+								<div class="about__content">
+									<div class="about__descr">
+										<p>
+											Анатомічна форма подушки забезпечує природну підтримку в зручному для вас положенні.
+										</p>
+										<p>
+											Завдяки двом валикам — нижчому для спини і вищому для положення на боці — вона легко
+								адаптується.
+										</p>
+										<p>
+											М’яка підтримка без зайвого тиску — це комфорт, менше зморшок і справжній відпочинок для
+								тіла та шкіри.
+										</p>
+									</div>
+								</div>
+								<div class="about__img">
+									<img alt="Image" loading="lazy" src="./assets/img/about/about-img-2.webp">
+								</div>
+							</div>
+						</div>
+						<div class="about__bottom">
+							<div class="about__prices prices">
+								<div class="prices__price">
+									<span>399</span>
+									грн
+								</div>
+								<div class="prices__oldprice">
+									<span>665</span>
+									грн
+								</div>
+							</div>
+							<button type="button" data-fls-scrollto="#contacts" class="about__btn btn">Замовити зі знижкою</button>
+						</div>
+					</div>
+				</section>
+				<section class="features">
+					<div class="features__container">
+						<h2 class="features__title">
+							Тепер не ви шукаєте зручне положення, а
+							<span>подушка сама підлаштовується</span>
+							під вас
+						</h2>
+						<div class="features__body">
+							<div class="features__img">
+								<img alt="Image" loading="lazy" src="./assets/img/features/features-img.webp">
+							</div>
+							<p class="features__text">
+								Memory Latex Pillow поєднує дві технології: натуральний латекс для еластичності та піноматеріал з
+					ефектом пам’яті для адаптації до форми вашого тіла
+							</p>
+							<div class="features__items">
+								<div class="features__item">
+									<img alt="Image" loading="lazy" src="./assets/img/features/features-img-2.webp">
+								</div>
+								<div class="features__item">
+									<img alt="Image" loading="lazy" src="./assets/img/features/features-img-3.webp">
+								</div>
+								<div class="features__item">
+									<img alt="Image" loading="lazy" src="./assets/img/features/features-img-4.webp">
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="video">
+					<div class="video__container">
+						<div class="video__body">
+							<div class="video__block">
+								<video src="./assets/video/auto%20turbo_1.mp4" controls></video>
+							</div>
+							<h2 class="video__title title">
+								відеогляд
+								<span>характеристики</span>
+							</h2>
+							<div class="video__content">
+								<ul class="video__list">
+									<li class="video__li">Розміри: 50x30x10/7 см</li>
+									<li class="video__li">Наповнювач: високоякісний, еластичний пінополіуретан Memory Foam</li>
+									<li class="video__li">
+										Знімний чохол на блискавці: антистатична, гіпоалергенна тканина -
+							поліестер/бавовна. Легко прати
+									</li>
+									<li class="video__li">Властивості: антибактеріальний ефект</li>
+									<li class="video__li">Ортопедичність: так</li>
+									<li class="video__li">Жорсткість: середня</li>
+								</ul>
+							</div>
+						</div>
+						<div class="video__bottom">
+							<div class="video__prices prices">
+								<div class="prices__price">
+									<span>399</span>
+									грн
+								</div>
+								<div class="prices__oldprice">
+									<span>665</span>
+									грн
+								</div>
+							</div>
+							<button type="button" data-fls-scrollto="#contacts" class="video__btn btn">Замовити зі знижкою</button>
+						</div>
+					</div>
+				</section>
+				<section class="reviews" id="reviews">
+					<div class="reviews__container">
+						<div class="reviews__head">
+							<h2 class="reviews__title title">що кажуть про ортопедичну подушку</h2>
+							<div class="reviews__subtitle">1379 клієнтів вже задоволені своєю подушкою</div>
+						</div>
+						<div class="reviews__body">
+							<div class="reviews__img">
+								<img alt="Image" loading="lazy" src="./assets/img/reviews/reviews-img.webp">
+							</div>
+							<div class="reviews__items">
+								<div class="reviews__item">
+									<div class="reviews__rating">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+									</div>
+									<div class="reviews__text">
+										Довго шукала подушку, після якої не болить шия зранку і нарешті
+							знайшла! Сплю глибше, засинаю швидше, а найголовніше — прокидаюсь без відчуття втоми. Дуже
+							задоволена.
+									</div>
+									<div class="reviews__name">Ірина, Київ</div>
+								</div>
+								<div class="reviews__item">
+									<div class="reviews__rating">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+									</div>
+									<div class="reviews__text">
+										Після довгого дня за комп’ютером ця подушка — справжній порятунок.
+							Відчуття, ніби голова лягає в ідеальне положення. Засинаю моментально. Рекомендую.
+									</div>
+									<div class="reviews__name">Марина, Одеса</div>
+								</div>
+								<div class="reviews__item">
+									<div class="reviews__rating">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+										<img src="./assets/img/icons/star.svg" alt="Image" loading="lazy">
+									</div>
+									<div class="reviews__text">
+										З перших хвилин було відчуття, ніби вона створена саме для мене.
+							М’яка, але з підтримкою. Пройшли головні болі, які раніше часто були зранку.
+									</div>
+									<div class="reviews__name">Олександр, Черкаси</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="delivery" id="delivery">
+					<div class="delivery__container">
+						<div class="delivery__body">
+							<div class="delivery__content">
+								<div class="delivery__icon">
+									<svg width="60" height="60" viewbox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M7.5 30H30V33.75H7.5V30ZM3.75 20.625H22.5V24.375H3.75V20.625Z" fill="currentColor"></path>
+										<path d="M56.0981 31.1363L50.4731 18.0113C50.3286 17.674 50.0883 17.3867 49.782 17.1847C49.4757 16.9827 49.1169 16.875 48.75 16.875H43.125V13.125C43.125 12.6277 42.9274 12.1508 42.5758 11.7992C42.2242 11.4475 41.7473 11.25 41.25 11.25H11.25V15H39.375V38.5425C38.5211 39.0393 37.7738 39.6998 37.176 40.4862C36.5781 41.2726 36.1415 42.1694 35.8912 43.125H24.1087C23.6524 41.3575 22.5671 39.8171 21.0562 38.7926C19.5454 37.7681 17.7128 37.3298 15.9019 37.5598C14.091 37.7898 12.4261 38.6724 11.2194 40.0421C10.0127 41.4118 9.34689 43.1746 9.34689 45C9.34689 46.8255 10.0127 48.5882 11.2194 49.9579C12.4261 51.3276 14.091 52.2102 15.9019 52.4402C17.7128 52.6702 19.5454 52.2319 21.0562 51.2074C22.5671 50.1829 23.6524 48.6425 24.1087 46.875H35.8912C36.2991 48.4842 37.2319 49.9114 38.5421 50.931C39.8522 51.9505 41.4649 52.504 43.125 52.504C44.7851 52.504 46.3978 51.9505 47.7079 50.931C49.0181 49.9114 49.9509 48.4842 50.3587 46.875H54.375C54.8723 46.875 55.3492 46.6775 55.7008 46.3258C56.0524 45.9742 56.25 45.4973 56.25 45V31.875C56.2499 31.621 56.1983 31.3697 56.0981 31.1363ZM16.875 48.75C16.1333 48.75 15.4083 48.5301 14.7916 48.118C14.1749 47.706 13.6943 47.1203 13.4104 46.4351C13.1266 45.7498 13.0523 44.9958 13.197 44.2684C13.3417 43.541 13.6989 42.8728 14.2233 42.3484C14.7478 41.8239 15.416 41.4668 16.1434 41.3221C16.8708 41.1774 17.6248 41.2516 18.3101 41.5355C18.9953 41.8193 19.5809 42.2999 19.993 42.9166C20.4051 43.5333 20.625 44.2583 20.625 45C20.625 45.9946 20.2299 46.9484 19.5266 47.6517C18.8234 48.3549 17.8695 48.75 16.875 48.75ZM43.125 20.625H47.5125L51.5325 30H43.125V20.625ZM43.125 48.75C42.3833 48.75 41.6583 48.5301 41.0416 48.118C40.4249 47.706 39.9443 47.1203 39.6604 46.4351C39.3766 45.7498 39.3024 44.9958 39.447 44.2684C39.5917 43.541 39.9489 42.8728 40.4733 42.3484C40.9978 41.8239 41.666 41.4668 42.3934 41.3221C43.1208 41.1774 43.8748 41.2516 44.5601 41.5355C45.2453 41.8193 45.8309 42.2999 46.243 42.9166C46.6551 43.5333 46.875 44.2583 46.875 45C46.875 45.9946 46.4799 46.9484 45.7766 47.6517C45.0734 48.3549 44.1196 48.75 43.125 48.75ZM52.5 43.125H50.3587C49.9457 41.5189 49.0114 40.0953 47.7023 39.0774C46.3932 38.0594 44.7833 37.5046 43.125 37.5V33.75H52.5V43.125Z" fill="currentColor"></path>
+									</svg>
+								</div>
+								<h2 class="delivery__title title">Доставка і оплата</h2>
+								<div class="delivery__texts">
+									<p>Швидка доставка протягом 1–3 днів Новою Поштою або Укрпоштою</p>
+									<p>Оплата — при отриманні замовлення</p>
+									<p>Перед відправкою усе ретельно перевіряємо та гарантуємо 100% якість</p>
+								</div>
+							</div>
+							<div class="delivery__img">
+								<img alt="Image" loading="lazy" src="./assets/img/delivery/delivery-img.webp">
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="contacts" id="contacts">
+					<div class="contacts__container">
+						<div class="contacts__body">
+							<div class="contacts__percent">-40%</div>
+							<h2 class="contacts__title">замовте ортопедичну подушку
+					за акційною ціною</h2>
+							<div class="contacts__prices prices">
+								<div class="prices__price">
+									<span>399</span>
+									грн замість
+								</div>
+								<div class="prices__oldprice">
+									<span>665</span>
+									грн
+								</div>
+							</div>
+							<form class="contacts__form">
+								<input autocomplete="off" type="text" name="name" placeholder="Вкажіть ім’я" class="contacts__input">
+								<input autocomplete="off" type="text" name="phone" placeholder="Номер телефону" class="contacts__input">
+								<button type="submit" class="contacts__btn btn">купити зі знижкою</button>
+							</form>
+							<div class="contacts__info">
+								<svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 1.5C14.76 1.5 17 3.74 17 6.5V8.5H18C19.1 8.5 20 9.4 20 10.5V20.5C20 21.6 19.1 22.5 18 22.5H6C4.9 22.5 4 21.6 4 20.5V10.5C4 9.4 4.9 8.5 6 8.5H7V6.5C7 3.74 9.24 1.5 12 1.5ZM7 10.5C6.45 10.5 6 10.95 6 11.5V19.5C6 20.05 6.45 20.5 7 20.5H17C17.55 20.5 18 20.05 18 19.5V11.5C18 10.95 17.55 10.5 17 10.5H7ZM12 13.5C13.1 13.5 14 14.4 14 15.5C14 16.6 13.1 17.5 12 17.5C10.9 17.5 10 16.6 10 15.5C10 14.4 10.9 13.5 12 13.5ZM12 3.5C10.34 3.5 9 4.84 9 6.5V8.5H15V6.5C15 4.84 13.66 3.5 12 3.5Z" fill="currentColor"></path>
+								</svg>
+								<p>Гарантуємо конфіденційність ваших персональних даних</p>
+							</div>
+						</div>
+						<div class="contacts__bottom">
+							<img src="./assets/img/icons/box.svg" alt="Image" loading="lazy">
+							<p>Ідеальний подарунок для тих, хто цінує якісний відпочинок</p>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer class="footer">
+				<div class="footer__container">
+					<div class="footer__body">
+						<div class="footer__info">
+							ТОВ "Шопінг 3"
+							<br>
+							ЄДРПОУ 44858473
+						</div>
+						<ul class="footer__list">
+							<li>
+								<a href="mailto:original.text2016@gmail.com">original.text2016@gmail.com</a>
+							</li>
+							<li>
+								<a href="http://gennutrain.epilane.shop/politics.html">Політика конфіденційності</a>
+							</li>
+							<li>
+								<a href="http://shaver-new.epilane.shop/oferta.html">Договір оферти</a>
+							</li>
+							<li>
+								<a href="http://shaver-new.epilane.shop/usersagitment.html">Користувача угода</a>
+							</li>
+							<li>
+								<a href="http://shaver-new.epilane.shop/conditions.html">Умови гарантії та повернення</a>
+							</li>
+							<li>
+								<a href="http://shaver-new.epilane.shop/vidmova.html">Відмова від відповідальності</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
